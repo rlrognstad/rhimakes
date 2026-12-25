@@ -1,0 +1,5 @@
+{{- /* {{< wide src="detail.jpg" alt="..." caption="..." >}}  One large photo, full width of the page column. */ -}}
+<figure class="wide">
+  {{ partial "picture.html" (dict "page" .Page "src" (.Get "src") "alt" (.Get "alt") "ratio" "3 / 2" "label" (.Get "src" | default "wide photo")) }}
+  {{ with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>

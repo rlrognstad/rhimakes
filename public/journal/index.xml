@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Journal on RhiMakes</title>
+		<link>http://localhost:1313/journal/</link>
+		<description>Recent content in Journal on RhiMakes</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 12:47:00 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/journal/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2026 12 17 Starting out</title>
+				<link>http://localhost:1313/journal/2026/2026-12-17-starting-out/</link>
+				<pubDate>Thu, 17 Dec 2026 12:47:00 -0500</pubDate>
+				<guid>http://localhost:1313/journal/2026/2026-12-17-starting-out/</guid>
+				<description>&lt;h1 id=&#34;starting-out&#34;&gt;Starting out&lt;/h1&gt;&#xA;&lt;p&gt;Two recent works led to the initiation of these posts. By that I mean recently read, not necessarily recently written.&lt;/p&gt;&#xA;&lt;h2 id=&#34;legacy-of-practice&#34;&gt;Legacy of practice&lt;/h2&gt;&#xA;&lt;p&gt;&lt;em&gt;&amp;ldquo;Only you must understand, first of all, that these powers, which indeed are noble and desirable, cannot be got without work.&amp;rdquo;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;getting-good-in-public&#34;&gt;Getting good in public&lt;/h2&gt;</description>
+			</item>
+			<item>
+				<title>[Post title: a short, text-first note]</title>
+				<link>http://localhost:1313/journal/2026/post-title-a-short-text-first-note/</link>
+				<pubDate>Wed, 16 Dec 2026 09:00:00 -0500</pubDate>
+				<guid>http://localhost:1313/journal/2026/post-title-a-short-text-first-note/</guid>
+				<description>&lt;p&gt;[A few lines of the post&amp;rsquo;s opening. The homepage shows roughly the first 70 words of each entry, the way an old blog front page does.]&lt;/p&gt;&#xA;&lt;p&gt;[Write the rest in plain Markdown. Link to &lt;a href=&#34;https://example.com/&#34;&gt;sources, tools and other makers&lt;/a&gt; inline.]&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>[Post title: things I read this week]</title>
+				<link>http://localhost:1313/journal/2026/post-title-things-i-read-this-week/</link>
+				<pubDate>Tue, 15 Dec 2026 09:00:00 -0500</pubDate>
+				<guid>http://localhost:1313/journal/2026/post-title-things-i-read-this-week/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/&#34;&gt;a link&lt;/a&gt; — [why it caught your eye]&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/&#34;&gt;a link&lt;/a&gt; — [a one-line comment]&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/&#34;&gt;a link&lt;/a&gt; — [a one-line comment]&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

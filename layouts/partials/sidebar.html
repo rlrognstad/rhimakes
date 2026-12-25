@@ -1,0 +1,41 @@
+<aside class="sidebar" aria-label="Sidebar">
+  <section>
+    <h2 class="label">About</h2>
+    {{ $p := site.Params.portrait }}
+    {{ if and $p (fileExists (printf "static/%s" $p)) }}
+    <img class="portrait" src="{{ $p | relURL }}" alt="Rhi's workbench: watercolour insect studies beside an ink palette, brushes and a beetle field guide" width="220" height="220">
+    {{ else }}
+    <div class="ph portrait" role="img" aria-label="Portrait to come"><span>portrait</span></div>
+    {{ end }}
+    <div class="about-blurb">{{ site.Params.about | markdownify }} <a href="{{ "about/" | relURL }}">More about me</a></div>
+  </section>
+
+  {{ $projects := where site.RegularPages "Section" "projects" }}
+  {{ with $projects }}
+  <section>
+    <h2 class="label">Projects</h2>
+    <div class="mini-grid">
+      {{ range first 6 . }}
+      <a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ partial "picture.html" (dict "page" . "src" .Params.hero "alt" .Title "fill" "240x240" "ratio" "1 / 1" "label" "") }}</a>
+      {{ end }}
+    </div>
+    <p class="small-link"><a href="{{ "projects/" | relURL }}">All projects →</a></p>
+  </section>
+  {{ end }}
+
+  {{ with site.Taxonomies.topics }}
+  <section>
+    <h2 class="label">Topics</h2>
+    <p class="topics">{{ range $i, $t := .ByCount }}{{ if $i }} · {{ end }}<a href="{{ $t.Page.RelPermalink }}">{{ $t.Page.LinkTitle }}</a>{{ end }}</p>
+  </section>
+  {{ end }}
+
+  {{ with site.Params.elsewhere }}
+  <section>
+    <h2 class="label">Elsewhere</h2>
+    <ul>
+      {{ range . }}<li><a href="{{ .url }}">{{ .name }}</a></li>{{ end }}
+    </ul>
+  </section>
+  {{ end }}
+</aside>

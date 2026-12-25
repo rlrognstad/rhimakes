@@ -1,0 +1,8 @@
+{{- /* {{< pair left="a.jpg" right="b.jpg" alt-left="..." alt-right="..." caption="..." >}}  Two tall photos side by side. */ -}}
+<figure class="pair">
+  <div class="pair-grid">
+    {{ partial "picture.html" (dict "page" .Page "src" (.Get "left") "alt" (.Get "alt-left") "width" 1000 "sizes" "(min-width: 1040px) 490px, 50vw" "ratio" "4 / 5" "label" (.Get "left" | default "photo")) }}
+    {{ partial "picture.html" (dict "page" .Page "src" (.Get "right") "alt" (.Get "alt-right") "width" 1000 "sizes" "(min-width: 1040px) 490px, 50vw" "ratio" "4 / 5" "label" (.Get "right" | default "photo")) }}
+  </div>
+  {{ with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>

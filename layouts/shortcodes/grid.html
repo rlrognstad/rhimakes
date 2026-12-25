@@ -1,0 +1,11 @@
+{{- /* {{< grid src="a.jpg b.jpg c.jpg" caption="..." >}}  Square thumbnails, three across. Alt text comes from the caption. */ -}}
+{{- $page := .Page -}}
+{{- $cap := .Get "caption" -}}
+<figure class="grid">
+  <div class="grid3">
+    {{ range split (.Get "src" | default "") " " }}
+      {{ if . }}{{ partial "picture.html" (dict "page" $page "src" . "alt" ($cap | default "" | plainify) "fill" "800x800" "ratio" "1 / 1" "label" .) }}{{ end }}
+    {{ end }}
+  </div>
+  {{ with $cap }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>

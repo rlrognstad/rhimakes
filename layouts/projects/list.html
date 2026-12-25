@@ -1,0 +1,15 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+{{ with .Content }}<div class="list-intro">{{ . }}</div>{{ end }}
+<div class="project-cards">
+  {{ range .RegularPages }}
+  <article class="card">
+    <a href="{{ .RelPermalink }}">
+      {{ partial "picture.html" (dict "page" . "src" .Params.hero "alt" "" "fill" "800x600" "ratio" "4 / 3" "label" "project photo") }}
+      <h2>{{ .Title }}</h2>
+    </a>
+    <p class="meta">{{ .Date.Format "Jan 2006" }}{{ with .Params.subtitle }} · {{ . }}{{ end }}</p>
+  </article>
+  {{ end }}
+</div>
+{{ end }}

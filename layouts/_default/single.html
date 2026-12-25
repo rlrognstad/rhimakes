@@ -1,0 +1,20 @@
+{{ define "main" }}
+<article class="post">
+  <header>
+    {{ if eq .Section "journal" }}
+    <p class="meta"><a href="{{ "journal/" | relURL }}">journal</a> · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>{{ with .GetTerms "topics" }} · {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}</p>
+    {{ end }}
+    <h1>{{ .Title }}</h1>
+  </header>
+  <div class="post-body">
+    {{ .Content }}
+  </div>
+  {{ if eq .Section "journal" }}
+  <nav class="prevnext" aria-label="More entries">
+    <span>{{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}</span>
+    <a href="{{ "/" | relURL }}">home</a>
+    <span>{{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}</span>
+  </nav>
+  {{ end }}
+</article>
+{{ end }}

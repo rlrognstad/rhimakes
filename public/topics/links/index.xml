@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Links on RhiMakes</title>
+		<link>http://localhost:1313/topics/links/</link>
+		<description>Recent content in Links on RhiMakes</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 15 Dec 2026 09:00:00 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/topics/links/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>[Post title: things I read this week]</title>
+				<link>http://localhost:1313/journal/2026/post-title-things-i-read-this-week/</link>
+				<pubDate>Tue, 15 Dec 2026 09:00:00 -0500</pubDate>
+				<guid>http://localhost:1313/journal/2026/post-title-things-i-read-this-week/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/&#34;&gt;a link&lt;/a&gt; — [why it caught your eye]&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/&#34;&gt;a link&lt;/a&gt; — [a one-line comment]&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/&#34;&gt;a link&lt;/a&gt; — [a one-line comment]&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

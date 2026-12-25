@@ -1,0 +1,17 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+{{ if eq .Kind "taxonomy" }}
+  <ul class="term-list">
+    {{ range .Data.Terms.ByCount }}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a> <span class="meta">({{ .Count }})</span></li>
+    {{ end }}
+  </ul>
+{{ else }}
+  {{ with .Content }}<div class="list-intro">{{ . }}</div>{{ end }}
+  {{ $pages := .Pages }}
+  {{ if eq .Kind "section" }}{{ $pages = .RegularPagesRecursive }}{{ end }}
+  {{ $pag := .Paginate $pages }}
+  {{ range $pag.Pages }}{{ partial "post-summary.html" . }}{{ end }}
+  {{ partial "pager.html" $pag }}
+{{ end }}
+{{ end }}

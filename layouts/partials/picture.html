@@ -1,0 +1,34 @@
+{{- /*
+  Responsive image from a page bundle, or a grey placeholder if the file isn't there yet.
+  Call with a dict:
+    page    the page whose folder holds the image (required)
+    src     file name inside that folder, e.g. "hero.jpg"
+    alt     alt text
+    width   largest width to produce (default 1600)
+    fill    optional crop, e.g. "800x800" (square thumbnails)
+    sizes   optional sizes attribute
+    ratio   placeholder shape, e.g. "3 / 2"
+    label   placeholder label
+    loading "lazy" (default) or "eager"
+*/ -}}
+{{- $img := "" -}}
+{{- with .src -}}{{- $img = $.page.Resources.Get . -}}{{- end -}}
+{{- if $img -}}
+  {{- if .fill -}}
+    {{- $f := $img.Fill (printf "%s q80" .fill) -}}
+    <img src="{{ $f.RelPermalink }}" width="{{ $f.Width }}" height="{{ $f.Height }}" alt="{{ .alt }}" loading="{{ .loading | default "lazy" }}" decoding="async">
+  {{- else -}}
+    {{- $w := .width | default 1600 -}}
+    {{- $big := $img -}}
+    {{- if gt $img.Width $w -}}{{- $big = $img.Resize (printf "%dx q80" $w) -}}{{- end -}}
+    {{- if gt $img.Width 900 -}}
+      {{- $small := $img.Resize "800x q80" -}}
+      <img src="{{ $big.RelPermalink }}" srcset="{{ $small.RelPermalink }} 800w, {{ $big.RelPermalink }} {{ $big.Width }}w" sizes="{{ .sizes | default "(min-width: 1040px) 992px, 100vw" }}" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="{{ .alt }}" loading="{{ .loading | default "lazy" }}" decoding="async">
+    {{- else -}}
+      <img src="{{ $big.RelPermalink }}" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="{{ .alt }}" loading="{{ .loading | default "lazy" }}" decoding="async">
+    {{- end -}}
+  {{- end -}}
+{{- else -}}
+  {{- with .src -}}{{- warnf "picture: %q not found in %s (showing a placeholder)" . $.page.File.Dir -}}{{- end -}}
+  <div class="ph" style="aspect-ratio: {{ .ratio | default "3 / 2" | safeCSS }}" role="img" aria-label="{{ .alt | default "Photo to come" }}"><span>{{ .label | default "photo" }}</span></div>
+{{- end -}}

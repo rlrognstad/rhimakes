@@ -1,0 +1,38 @@
+{{ define "main" }}
+<article class="project">
+  <header class="project-head">
+    <p class="meta"><a href="{{ "projects/" | relURL }}">projects</a>{{ with .GetTerms "topics" }} / {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time></p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="dek">{{ . }}</p>{{ end }}
+  </header>
+
+  <div class="bleed hero">
+    {{ partial "picture.html" (dict "page" . "src" .Params.hero "alt" (.Params.hero_alt | default "") "width" 2400 "sizes" "100vw" "ratio" "16 / 7" "label" "hero photo: full width" "loading" "eager") }}
+  </div>
+
+  <div class="project-body">
+    {{ with .Params.details }}
+    <aside class="details" aria-label="Project details">
+      <dl>
+        {{ range . }}<dt>{{ .label }}</dt><dd>{{ .value }}</dd>{{ end }}
+      </dl>
+    </aside>
+    {{ end }}
+
+    {{ .Content }}
+
+    {{ with .Params.shop }}
+    <aside class="shop" aria-label="Shop">
+      <p>{{ .text | markdownify }}</p>
+      <a class="button" href="{{ .url }}">view in shop</a>
+    </aside>
+    {{ end }}
+  </div>
+
+  <nav class="prevnext" aria-label="More projects">
+    <span>{{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}</span>
+    <a href="{{ "/" | relURL }}">back to the journal</a>
+    <span>{{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}</span>
+  </nav>
+</article>
+{{ end }}

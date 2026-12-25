@@ -1,0 +1,13 @@
+{{- $thumb := "" -}}
+{{- with .Params.thumbnail -}}{{- $thumb = $.Resources.Get . -}}{{- end -}}
+<article class="entry{{ if $thumb }} has-thumb{{ end }}">
+  {{ with $thumb }}
+  {{ $t := .Fill "320x240 q80" }}
+  <a class="thumb" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $t.RelPermalink }}" width="160" height="120" alt="" loading="lazy"></a>
+  {{ end }}
+  <div class="entry-text">
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>{{ with .GetTerms "topics" }} · {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}</p>
+    <h3 class="entry-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <div class="summary">{{ .Summary }}{{ if .Truncated }} <a href="{{ .RelPermalink }}">more…</a>{{ end }}</div>
+  </div>
+</article>

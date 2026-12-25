@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{ $projects := where site.RegularPages "Section" "projects" }}
+{{ range first 1 $projects }}
+<section class="featured" aria-label="Latest project">
+  <a class="featured-img" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
+    {{ partial "picture.html" (dict "page" . "src" .Params.hero "alt" "" "ratio" "16 / 8" "label" "latest project photo" "loading" "eager") }}
+  </a>
+  <div class="featured-head">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <span class="meta">{{ .Date.Format "Jan 2, 2006" }} · project</span>
+  </div>
+  <p class="featured-dek">{{ with .Params.subtitle }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 200 }}{{ end }} <a href="{{ .RelPermalink }}">See the whole project →</a></p>
+</section>
+{{ end }}
+
+<div class="columns">
+  <section class="main-col" aria-labelledby="journal-label">
+    <h2 class="label" id="journal-label">Journal</h2>
+    {{ $posts := where site.RegularPages "Section" "journal" }}
+    {{ range first 8 $posts }}{{ partial "post-summary.html" . }}{{ end }}
+    {{ if gt (len $posts) 8 }}
+    <p class="more-links"><a href="{{ "journal/" | relURL }}">← older entries</a></p>
+    {{ end }}
+  </section>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

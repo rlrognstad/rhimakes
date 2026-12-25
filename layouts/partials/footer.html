@@ -1,0 +1,8 @@
+<footer class="site-footer">
+  <span>{{ site.Params.footer | default site.Title }}</span>
+  <span>
+    <a href="{{ "index.xml" | relURL }}">rss</a>
+    {{ with site.Params.email }} · <a href="mailto:{{ . }}">email</a>{{ end }}
+    · <a href="#content">top ↑</a>
+  </span>
+</footer>

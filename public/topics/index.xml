@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Topics on RhiMakes</title>
+		<link>http://localhost:1313/topics/</link>
+		<description>Recent content in Topics on RhiMakes</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 16 Dec 2026 09:00:00 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/topics/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Textiles</title>
+				<link>http://localhost:1313/topics/textiles/</link>
+				<pubDate>Wed, 16 Dec 2026 09:00:00 -0500</pubDate>
+				<guid>http://localhost:1313/topics/textiles/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Wood</title>
+				<link>http://localhost:1313/topics/wood/</link>
+				<pubDate>Wed, 16 Dec 2026 09:00:00 -0500</pubDate>
+				<guid>http://localhost:1313/topics/wood/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Links</title>
+				<link>http://localhost:1313/topics/links/</link>
+				<pubDate>Tue, 15 Dec 2026 09:00:00 -0500</pubDate>
+				<guid>http://localhost:1313/topics/links/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
