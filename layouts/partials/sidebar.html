@@ -7,7 +7,8 @@
     {{ else }}
     <div class="ph portrait" role="img" aria-label="Portrait to come"><span>portrait</span></div>
     {{ end }}
-    <div class="about-blurb">{{ site.Params.about | markdownify }} <a href="{{ "about/" | relURL }}">More about me</a></div>
+    <div class="about-blurb">{{ site.Params.about | markdownify }}</div>
+    {{/* Restore when the About page is published: <a href="/about/">More about me</a> */}}
   </section>
 
   {{ $projects := where site.RegularPages "Section" "projects" }}

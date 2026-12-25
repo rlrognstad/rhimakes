@@ -10,14 +10,21 @@
 		
 		
 		
-			<lastBuildDate>Wed, 16 Dec 2026 09:00:00 -0500</lastBuildDate>
+			<lastBuildDate>Thu, 17 Dec 2026 12:47:00 -0500</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/topics/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Textiles</title>
-				<link>http://localhost:1313/topics/textiles/</link>
-				<pubDate>Wed, 16 Dec 2026 09:00:00 -0500</pubDate>
-				<guid>http://localhost:1313/topics/textiles/</guid>
+				<title>Drawing</title>
+				<link>http://localhost:1313/topics/drawing/</link>
+				<pubDate>Thu, 17 Dec 2026 12:47:00 -0500</pubDate>
+				<guid>http://localhost:1313/topics/drawing/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Learning</title>
+				<link>http://localhost:1313/topics/learning/</link>
+				<pubDate>Thu, 17 Dec 2026 12:47:00 -0500</pubDate>
+				<guid>http://localhost:1313/topics/learning/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -25,13 +32,6 @@
 				<link>http://localhost:1313/topics/wood/</link>
 				<pubDate>Wed, 16 Dec 2026 09:00:00 -0500</pubDate>
 				<guid>http://localhost:1313/topics/wood/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Links</title>
-				<link>http://localhost:1313/topics/links/</link>
-				<pubDate>Tue, 15 Dec 2026 09:00:00 -0500</pubDate>
-				<guid>http://localhost:1313/topics/links/</guid>
 				<description></description>
 			</item>
 	</channel>

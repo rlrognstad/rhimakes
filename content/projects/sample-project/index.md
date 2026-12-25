@@ -3,6 +3,7 @@ title: "[Project title]"
 date: 2026-12-16T09:00:00-05:00
 subtitle: "[One line on what it is: what you made, from what, and for whom.]"
 topics: ["wood"]
+draft: true
 
 # Photos live in this folder, next to this file. Any size is fine: Hugo resizes them.
 hero: "hero.jpg"

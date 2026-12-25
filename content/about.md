@@ -1,5 +1,6 @@
 ---
 title: "About"
+draft: true
 ---
 
 I'm Rhi (say "ree"). [Who you are, what you make, and why you started this site.]

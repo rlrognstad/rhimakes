@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Learning on RhiMakes</title>
+		<link>http://localhost:1313/topics/learning/</link>
+		<description>Recent content in Learning on RhiMakes</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 17 Dec 2026 12:47:00 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/topics/learning/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Starting out</title>
+				<link>http://localhost:1313/journal/2026/starting-out/</link>
+				<pubDate>Thu, 17 Dec 2026 12:47:00 -0500</pubDate>
+				<guid>http://localhost:1313/journal/2026/starting-out/</guid>
+				<description>&lt;p&gt;Two recent works led to the initiation of these posts. By that I mean recently read, not necessarily recently written.&lt;/p&gt;&#xA;&lt;h3 id=&#34;legacy-of-practice&#34;&gt;Legacy of practice&lt;/h3&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Only you must understand, first of all, that these powers, which indeed are noble and desirable, cannot be got without work.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;I&amp;rsquo;ve been looking for some supplements to my drawing courses that are rooted in classical practice. This quote is from John Ruskin&amp;rsquo;s &lt;em&gt;The Elements of Drawing&lt;/em&gt;, which is in the public domain and I&amp;rsquo;ve been reading on &lt;a href=&#34;https://www.gutenberg.org/files/30325/old/30325-h/30325-h.htm&#34;&gt;Project Gutenberg&lt;/a&gt;. I&amp;rsquo;m attracted to Ruskin&amp;rsquo;s thoughts on the &amp;ldquo;powers&amp;rdquo; of drawing, like recording things that cannot be written. Also that skills that are worthwhile need time and effort to develop and maintain, which is a refreshing contrast to the push to move faster and take shortcuts in much of my life.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

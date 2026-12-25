@@ -14,25 +14,11 @@
 		
 			<atom:link href="http://localhost:1313/journal/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>2026 12 17 Starting out</title>
-				<link>http://localhost:1313/journal/2026/2026-12-17-starting-out/</link>
+				<title>Starting out</title>
+				<link>http://localhost:1313/journal/2026/starting-out/</link>
 				<pubDate>Thu, 17 Dec 2026 12:47:00 -0500</pubDate>
-				<guid>http://localhost:1313/journal/2026/2026-12-17-starting-out/</guid>
-				<description>&lt;h1 id=&#34;starting-out&#34;&gt;Starting out&lt;/h1&gt;&#xA;&lt;p&gt;Two recent works led to the initiation of these posts. By that I mean recently read, not necessarily recently written.&lt;/p&gt;&#xA;&lt;h2 id=&#34;legacy-of-practice&#34;&gt;Legacy of practice&lt;/h2&gt;&#xA;&lt;p&gt;&lt;em&gt;&amp;ldquo;Only you must understand, first of all, that these powers, which indeed are noble and desirable, cannot be got without work.&amp;rdquo;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;getting-good-in-public&#34;&gt;Getting good in public&lt;/h2&gt;</description>
-			</item>
-			<item>
-				<title>[Post title: a short, text-first note]</title>
-				<link>http://localhost:1313/journal/2026/post-title-a-short-text-first-note/</link>
-				<pubDate>Wed, 16 Dec 2026 09:00:00 -0500</pubDate>
-				<guid>http://localhost:1313/journal/2026/post-title-a-short-text-first-note/</guid>
-				<description>&lt;p&gt;[A few lines of the post&amp;rsquo;s opening. The homepage shows roughly the first 70 words of each entry, the way an old blog front page does.]&lt;/p&gt;&#xA;&lt;p&gt;[Write the rest in plain Markdown. Link to &lt;a href=&#34;https://example.com/&#34;&gt;sources, tools and other makers&lt;/a&gt; inline.]&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>[Post title: things I read this week]</title>
-				<link>http://localhost:1313/journal/2026/post-title-things-i-read-this-week/</link>
-				<pubDate>Tue, 15 Dec 2026 09:00:00 -0500</pubDate>
-				<guid>http://localhost:1313/journal/2026/post-title-things-i-read-this-week/</guid>
-				<description>&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/&#34;&gt;a link&lt;/a&gt; — [why it caught your eye]&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/&#34;&gt;a link&lt;/a&gt; — [a one-line comment]&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://example.com/&#34;&gt;a link&lt;/a&gt; — [a one-line comment]&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+				<guid>http://localhost:1313/journal/2026/starting-out/</guid>
+				<description>&lt;p&gt;Two recent works led to the initiation of these posts. By that I mean recently read, not necessarily recently written.&lt;/p&gt;&#xA;&lt;h3 id=&#34;legacy-of-practice&#34;&gt;Legacy of practice&lt;/h3&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Only you must understand, first of all, that these powers, which indeed are noble and desirable, cannot be got without work.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;I&amp;rsquo;ve been looking for some supplements to my drawing courses that are rooted in classical practice. This quote is from John Ruskin&amp;rsquo;s &lt;em&gt;The Elements of Drawing&lt;/em&gt;, which is in the public domain and I&amp;rsquo;ve been reading on &lt;a href=&#34;https://www.gutenberg.org/files/30325/old/30325-h/30325-h.htm&#34;&gt;Project Gutenberg&lt;/a&gt;. I&amp;rsquo;m attracted to Ruskin&amp;rsquo;s thoughts on the &amp;ldquo;powers&amp;rdquo; of drawing, like recording things that cannot be written. Also that skills that are worthwhile need time and effort to develop and maintain, which is a refreshing contrast to the push to move faster and take shortcuts in much of my life.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
