@@ -41,23 +41,19 @@ Photos can be any size; Hugo makes smaller copies when it builds. Use JPG or PNG
 Site-wide settings (tagline, About blurb, link colour, email, the "Elsewhere" links) are in `hugo.toml`.
 Put a square photo at `static/images/portrait.jpg` for the sidebar. Colours and fonts are in `static/css/site.css`.
 
-## Put it online (Cloudflare Pages, free)
+## Put it online (Porkbun Static Hosting)
 
-1. Make a GitHub repository and push this folder to it.
-2. In the Cloudflare dashboard: **Workers & Pages → Create → Pages → Connect to Git**, and choose the repository.
-   - Framework preset: **Hugo**
-   - Build command: `hugo --gc --minify`
-   - Build output directory: `public`
-   - Environment variable: `HUGO_VERSION` = the number `hugo version` prints on your computer (for example `0.152.2`)
-3. Deploy. You get a `*.pages.dev` address to check it.
-4. Connect rhimakes.com. Cloudflare Pages needs the domain's DNS to be on Cloudflare to use the bare domain:
-   - In Cloudflare, **Add a domain → rhimakes.com** (free plan). It shows you two nameservers.
-   - In Porkbun, open rhimakes.com → **Authoritative nameservers** and replace Porkbun's with Cloudflare's two.
-     Porkbun stays your registrar and keeps billing the renewal; only DNS moves.
-   - Back in the Pages project: **Custom domains → add `rhimakes.com` and `www.rhimakes.com`**. HTTPS is set up for you.
-5. Leave rhimaking.com at Porkbun and use Porkbun's **URL forwarding** to send it to https://rhimakes.com.
+Every push to `main` runs a GitHub Action (`.github/workflows/deploy.yml`) that builds the site, without drafts, and puts the
+finished files on a branch called `deploy`. Porkbun serves that branch.
 
-If you want an address like hello@rhimakes.com once DNS is on Cloudflare, set it up with Cloudflare's **Email Routing** (Porkbun's
-email forwarding only works while Porkbun runs the DNS).
+One-time setup:
 
-From then on, `git push` publishes: Cloudflare rebuilds the site in a minute or two.
+1. Push to `main`, then check the repository's **Actions** tab on GitHub for a green tick. This creates the `deploy` branch.
+2. In Porkbun, open **Domain Management** and click the Static Hosting icon for rhimakes.com.
+3. Under **GitHub Connect**, click **connect**, choose **Only select repositories**, and pick this one.
+4. Back in Porkbun, select the repository, then the **`deploy`** branch (not `main`).
+5. Use Porkbun's **URL forwarding** to send rhimaking.com to https://rhimakes.com.
+
+From then on, `git push` publishes. Don't edit the `deploy` branch by hand: it is replaced on every push.
+
+When you update Hugo on your computer, change `HUGO_VERSION` in `deploy.yml` to match `hugo version`.
