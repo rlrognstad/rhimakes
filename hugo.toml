@@ -4,8 +4,8 @@ title = "RhiMakes"
 enableRobotsTXT = true
 
 [params]
-  tagline = "making, mending, & remaking with a focus on traditional media"
-  description = "Rhi's journal and projects: making, mending and remaking things by hand."
+  tagline = "making, mending, & remaking with a focus on traditional techniques and media"
+  description = ""
   # Link colour. Other options from the mockup: #9a3b1f (rust), #2f5d3a (green), #6b3f8a (plum)
   accent = "#1d4aa8"
   # Sidebar "About" blurb (Markdown allowed)
