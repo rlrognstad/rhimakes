@@ -10,6 +10,10 @@
     {{ .Content }}
   </div>
   {{ if eq .Section "journal" }}
+  {{ with site.Params.email }}
+  {{ $subject := replace (urlquery (printf "Re: %s" $.Title)) "+" "%20" }}
+  <p class="reply">Thoughts? <a href="{{ printf "mailto:%s?subject=%s" . $subject | safeURL }}">Reply by email.</a></p>
+  {{ end }}
   <nav class="prevnext" aria-label="More entries">
     <span>{{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}</span>
     <a href="{{ "/" | relURL }}">home</a>

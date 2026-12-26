@@ -8,6 +8,7 @@
     <div class="ph portrait" role="img" aria-label="Portrait to come"><span>portrait</span></div>
     {{ end }}
     <div class="about-blurb">{{ site.Params.about | markdownify }}</div>
+    {{ with site.Params.email }}<p class="small-link"><a href="mailto:{{ . }}">{{ . }}</a></p>{{ end }}
     {{/* Restore when the About page is published: <a href="/about/">More about me</a> */}}
   </section>
 
